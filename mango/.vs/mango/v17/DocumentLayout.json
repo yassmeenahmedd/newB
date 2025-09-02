@@ -1,0 +1,297 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yassm\\source\\repos\\mango\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.services.couponapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB915A7-708A-417F-B420-7F87544B8CB6}|Mango.web\\Mango.web.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.web\\services\\iservice\\couponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB915A7-708A-417F-B420-7F87544B8CB6}|Mango.web\\Mango.web.csproj|solutionrelative:mango.web\\services\\iservice\\couponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB915A7-708A-417F-B420-7F87544B8CB6}|Mango.web\\Mango.web.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.web\\services\\iservice\\icouponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB915A7-708A-417F-B420-7F87544B8CB6}|Mango.web\\Mango.web.csproj|solutionrelative:mango.web\\services\\iservice\\icouponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB915A7-708A-417F-B420-7F87544B8CB6}|Mango.web\\Mango.web.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.web\\services\\iservice\\ibaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB915A7-708A-417F-B420-7F87544B8CB6}|Mango.web\\Mango.web.csproj|solutionrelative:mango.web\\services\\iservice\\ibaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB915A7-708A-417F-B420-7F87544B8CB6}|Mango.web\\Mango.web.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.web\\services\\iservice\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB915A7-708A-417F-B420-7F87544B8CB6}|Mango.web\\Mango.web.csproj|solutionrelative:mango.web\\services\\iservice\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.services.couponapi\\models\\dto\\coupondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\models\\dto\\coupondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB915A7-708A-417F-B420-7F87544B8CB6}|Mango.web\\Mango.web.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.web\\models\\responcedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB915A7-708A-417F-B420-7F87544B8CB6}|Mango.web\\Mango.web.csproj|solutionrelative:mango.web\\models\\responcedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB915A7-708A-417F-B420-7F87544B8CB6}|Mango.web\\Mango.web.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.web\\models\\requestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB915A7-708A-417F-B420-7F87544B8CB6}|Mango.web\\Mango.web.csproj|solutionrelative:mango.web\\models\\requestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB915A7-708A-417F-B420-7F87544B8CB6}|Mango.web\\Mango.web.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.web\\utility\\apitypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB915A7-708A-417F-B420-7F87544B8CB6}|Mango.web\\Mango.web.csproj|solutionrelative:mango.web\\utility\\apitypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB915A7-708A-417F-B420-7F87544B8CB6}|Mango.web\\Mango.web.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.web\\mango.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8AB915A7-708A-417F-B420-7F87544B8CB6}|Mango.web\\Mango.web.csproj|solutionrelative:mango.web\\mango.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.services.couponapi\\models\\dto\\responcedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\models\\dto\\responcedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.services.couponapi\\controllers\\couponapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\controllers\\couponapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.services.couponapi\\mappingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\mappingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.services.couponapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.services.couponapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.services.couponapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|c:\\users\\yassm\\source\\repos\\mango\\mango.services.couponapi\\models\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B10A69-958A-4DDB-8425-105EC924F655}|mango.Services.CouponAPI\\mango.Services.CouponAPI.csproj|solutionrelative:mango.services.couponapi\\models\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "mango.Services.CouponAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "mango.Services.CouponAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-27T11:58:45.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ICouponService.cs",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\Mango.web\\Services\\IService\\ICouponService.cs",
+              "RelativeDocumentMoniker": "Mango.web\\Services\\IService\\ICouponService.cs",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\Mango.web\\Services\\IService\\ICouponService.cs",
+              "RelativeToolTip": "Mango.web\\Services\\IService\\ICouponService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T08:21:04.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CouponService.cs",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\Mango.web\\Services\\IService\\CouponService.cs",
+              "RelativeDocumentMoniker": "Mango.web\\Services\\IService\\CouponService.cs",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\Mango.web\\Services\\IService\\CouponService.cs",
+              "RelativeToolTip": "Mango.web\\Services\\IService\\CouponService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T08:37:39.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseService.cs",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\Mango.web\\Services\\IService\\BaseService.cs",
+              "RelativeDocumentMoniker": "Mango.web\\Services\\IService\\BaseService.cs",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\Mango.web\\Services\\IService\\BaseService.cs",
+              "RelativeToolTip": "Mango.web\\Services\\IService\\BaseService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T07:34:49.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IBaseService.cs",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\Mango.web\\Services\\IService\\IBaseService.cs",
+              "RelativeDocumentMoniker": "Mango.web\\Services\\IService\\IBaseService.cs",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\Mango.web\\Services\\IService\\IBaseService.cs",
+              "RelativeToolTip": "Mango.web\\Services\\IService\\IBaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T12:58:32.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CouponDTO.cs",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\Models\\DTO\\CouponDTO.cs",
+              "RelativeDocumentMoniker": "mango.Services.CouponAPI\\Models\\DTO\\CouponDTO.cs",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\Models\\DTO\\CouponDTO.cs",
+              "RelativeToolTip": "mango.Services.CouponAPI\\Models\\DTO\\CouponDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:02:53.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ResponceDTO.cs",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\Mango.web\\Models\\ResponceDTO.cs",
+              "RelativeDocumentMoniker": "Mango.web\\Models\\ResponceDTO.cs",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\Mango.web\\Models\\ResponceDTO.cs",
+              "RelativeToolTip": "Mango.web\\Models\\ResponceDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T12:47:23.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\Mango.web\\Models\\RequestDTO.cs",
+              "RelativeDocumentMoniker": "Mango.web\\Models\\RequestDTO.cs",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\Mango.web\\Models\\RequestDTO.cs",
+              "RelativeToolTip": "Mango.web\\Models\\RequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T12:50:41.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApiTypes.cs",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\Mango.web\\Utility\\ApiTypes.cs",
+              "RelativeDocumentMoniker": "Mango.web\\Utility\\ApiTypes.cs",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\Mango.web\\Utility\\ApiTypes.cs",
+              "RelativeToolTip": "Mango.web\\Utility\\ApiTypes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T12:53:57.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Mango.web.csproj",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\Mango.web\\Mango.web.csproj",
+              "RelativeDocumentMoniker": "Mango.web\\Mango.web.csproj",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\Mango.web\\Mango.web.csproj",
+              "RelativeToolTip": "Mango.web\\Mango.web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-31T12:57:33.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MappingConfig.cs",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\MappingConfig.cs",
+              "RelativeDocumentMoniker": "mango.Services.CouponAPI\\MappingConfig.cs",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\MappingConfig.cs",
+              "RelativeToolTip": "mango.Services.CouponAPI\\MappingConfig.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T10:37:53.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CouponAPIController.cs",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\Controllers\\CouponAPIController.cs",
+              "RelativeDocumentMoniker": "mango.Services.CouponAPI\\Controllers\\CouponAPIController.cs",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\Controllers\\CouponAPIController.cs",
+              "RelativeToolTip": "mango.Services.CouponAPI\\Controllers\\CouponAPIController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAiwHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T08:51:08.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ResponceDTO.cs",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\Models\\DTO\\ResponceDTO.cs",
+              "RelativeDocumentMoniker": "mango.Services.CouponAPI\\Models\\DTO\\ResponceDTO.cs",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\Models\\DTO\\ResponceDTO.cs",
+              "RelativeToolTip": "mango.Services.CouponAPI\\Models\\DTO\\ResponceDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T09:39:21.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "mango.Services.CouponAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\appsettings.json",
+              "RelativeToolTip": "mango.Services.CouponAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-31T07:20:37.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\Program.cs",
+              "RelativeDocumentMoniker": "mango.Services.CouponAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\Program.cs",
+              "RelativeToolTip": "mango.Services.CouponAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T10:55:40.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbcontext.cs",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\Data\\AppDbcontext.cs",
+              "RelativeDocumentMoniker": "mango.Services.CouponAPI\\Data\\AppDbcontext.cs",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\Data\\AppDbcontext.cs",
+              "RelativeToolTip": "mango.Services.CouponAPI\\Data\\AppDbcontext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAACFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:55:58.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Coupon.cs",
+              "DocumentMoniker": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\Models\\Coupon.cs",
+              "RelativeDocumentMoniker": "mango.Services.CouponAPI\\Models\\Coupon.cs",
+              "ToolTip": "C:\\Users\\yassm\\source\\repos\\mango\\mango.Services.CouponAPI\\Models\\Coupon.cs",
+              "RelativeToolTip": "mango.Services.CouponAPI\\Models\\Coupon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:01:18.806Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
